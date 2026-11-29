@@ -128,7 +128,7 @@ Room 080.02.017, RMIT Building 80, 445 Swanston Street, Melbourne
   </tr>
   <tr>
     <td>9:05-9:45</td>
-    <td>Invited Talk #1<br><b>Prof Germain Forestier</b></td>
+    <td>Invited Talk #1: Deep Learning for Time Series Classification<br><b>Prof Germain Forestier</b></td>
   </tr>
   <tr>
     <td>9:45-10:00</td>
@@ -148,7 +148,7 @@ Room 080.02.017, RMIT Building 80, 445 Swanston Street, Melbourne
   </tr>
   <tr>
     <td>11:00-11:40</td>
-    <td>Invited Talk #2<br><b>Prof James Bailey</b></td>
+    <td>Invited Talk #2: Forecasting Landslides Using Time Series Data<br><b>Prof James Bailey</b></td>
   </tr>
   <tr>
     <td>11:40-11:55</td>
