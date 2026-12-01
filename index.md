@@ -91,7 +91,7 @@ Room 080.02.017, RMIT Building 80, 445 Swanston Street, Melbourne
   </tr>
   <tr>
     <td>10:15-10:30</td>
-    <td><i>Time-Derived Covariate Utility After Weather Normalization in Zero-Shot Electricity Demand Forecasting</i> <a href="papers/14_Time_Derived_Covariate_Util.pdf">[paper]</a><br>Han Taehee</td>
+    <td><i>Time-Derived Covariate Utility After Weather Normalization in Zero-Shot Electricity Demand Forecasting</i> <a href="papers/14_Time_Derived_Covariate_Util.pdf">[paper]</a><br>Taehee Han</td>
   </tr>
   <tr>
     <td>10:30-11:00</td>
