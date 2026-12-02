@@ -5,6 +5,12 @@ title: "FMLTS 2026"
 **Future of Machine Learning for Time Series Workshop** @ ACML 2026  
 1 December 2026, Melbourne
 
+# Thanks
+
+Thanks to everyone for a successful workshop!  We look forward to meeting again at the next edition of FMLTS.
+
+PDFs for the presented papers are linked in the program below.
+
 # About
 
 Machine learning for time series is in a moment of transition.  Traditional specialised methods are now joined by deep learning and foundation models.  Yet most work is still done using very small datasets, and a significant amount of work suffers from weaknesses in benchmarking and evaluation practices.
