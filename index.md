@@ -109,11 +109,11 @@ Room 080.02.017, RMIT Building 80, 445 Swanston Street, Melbourne
   </tr>
   <tr>
     <td>11:40-11:55</td>
-    <td><i>Big Models, Small Gains: Frozen Forecasters as Classifiers on MONSTER</i> <a href="papers/14_Time_Derived_Covariate_Util.pdf">[paper]</a><br>Rishit Jain [remote]</td>
+    <td><i>Big Models, Small Gains: Frozen Forecasters as Classifiers on MONSTER</i> <a href="papers/15_Big_Models_Small_Gains_Froz.pdf">[paper]</a><br>Rishit Jain [remote]</td>
   </tr>
   <tr>
     <td>11:55-12:10</td>
-    <td><i>Time Series Classification by Fusing Random-Kernel Tokens into Convolutional Transformers</i> <a href="papers/15_Big_Models_Small_Gains_Froz.pdf">[paper]</a><br>Pranav Sankar Moorthi</td>
+    <td><i>Time Series Classification by Fusing Random-Kernel Tokens into Convolutional Transformers</i> <a href="papers/20_Time_Series_Classification_.pdf">[paper]</a><br>Pranav Sankar Moorthi</td>
   </tr>
   <tr>
     <td>12:10-12:15</td>
